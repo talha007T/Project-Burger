@@ -1,0 +1,254 @@
+/* Top Header Full CSS */
+.top-header{
+    background: rgb(226, 114, 10);
+    color: black;
+    font-size: 14px;
+    padding: 12px 0;
+}
+
+.top-header span{
+    margin-right: 20px;
+}
+
+.top-header i{
+    color: black;
+    margin-right: 6px;
+}
+
+/* Navigation Links */
+.top-link{
+    position: relative;
+    text-decoration: none;
+    color: black;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    padding-bottom: 5px;
+}
+
+/* Hover Color */
+.top-link:hover{
+    color: black;
+}
+
+/* Animated Underline */
+.top-link::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: white;
+    transition: 0.4s ease;
+}
+
+/* Show Underline on Hover */
+.top-link:hover::after{
+    width: 100%;
+}
+
+
+/* Responsive */
+@media(max-width:768px){
+
+    .top-header{
+        text-align: center;
+    }
+
+    .top-header span{
+        display: block;
+        margin-bottom: 8px;
+    }
+
+    .top-link{
+        margin: 0 10px;
+    }
+}
+
+
+/* Navbar */
+/*   Burger Restaurant Navbar */
+
+.custom-navbar{
+    background: #111;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Logo */
+.logo{
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Nav Links */
+.navbar-nav .nav-link{
+    position: relative;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    margin-left: 25px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+    padding-bottom: 6px;
+}
+
+/* Hover Text Color */
+.navbar-nav .nav-link:hover{
+    color: #ffb400;
+}
+
+/* Underline Animation */
+.navbar-nav .nav-link::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: rgb(226, 114, 10);
+    transition: 0.4s ease;
+}
+
+/* Hover Underline */
+.navbar-nav .nav-link:hover::after{
+    width: 100%;
+}
+
+/* Active Menu */
+.active-nav{
+    color: rgb(226, 114, 10)!important;
+}
+
+.active-nav::after{
+    width: 100% !important;
+}
+
+/* Login Button */
+.login-btn{
+    text-decoration: none;
+    background: rgb(226, 114, 10);
+    color: #111;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: 0.3s ease;
+    display: inline-block;
+}
+
+.login-btn:hover{
+    background: #fff;
+    color: #111;
+    transform: translateY(-2px);
+}
+
+/* Mobile Responsive */
+@media(max-width:991px){
+
+    .navbar-nav{
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .navbar-nav .nav-link{
+        margin: 12px 0;
+        display: inline-block;
+    }
+
+    .login-btn{
+        margin-top: 15px;
+    }
+}
+/* Navbaar End  */
+
+
+/* =========================
+      Hero Carousel Style */
+
+.hero-img{
+    height: 100vh;
+    object-fit: cover;
+    filter: brightness(45%);
+}
+
+/* Caption Content */
+.hero-content{
+    bottom: 50%;
+    transform: translateY(50%);
+}
+
+/* Heading */
+.hero-content h1{
+    font-size: 70px;
+    font-weight: 800;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* Paragraph */
+.hero-content p{
+    font-size: 18px;
+    color: #ddd;
+    margin-bottom: 30px;
+}
+
+/* Button */
+.hero-btn{
+    text-decoration: none;
+    background: #ffb400;
+    color: #111;
+    padding: 14px 35px;
+    border-radius: 40px;
+    font-weight: 700;
+    font-size: 16px;
+    transition: 0.4s ease;
+    display: inline-block;
+}
+
+/* Button Hover */
+.hero-btn:hover{
+    background: #fff;
+    color: #111;
+    transform: translateY(-3px);
+}
+
+/* Slider Arrows */
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 50%;
+    padding: 20px;
+}
+
+/* Indicators */
+.carousel-indicators button{
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 50%;
+    background-color: #ffb400 !important;
+}
+
+/* Mobile Responsive */
+@media(max-width:768px){
+
+    .hero-img{
+        height: 90vh;
+    }
+
+    .hero-content h1{
+        font-size: 38px;
+    }
+
+    .hero-content p{
+        font-size: 15px;
+    }
+
+    .hero-btn{
+        padding: 12px 25px;
+    }
+}
